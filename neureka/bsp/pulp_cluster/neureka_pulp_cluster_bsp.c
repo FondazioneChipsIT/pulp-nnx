@@ -19,7 +19,11 @@
  */
 
 #include "neureka_pulp_cluster_bsp.h"
+#ifdef USE_PMSIS
+#include "pmsis.h"
+#else
 #include "pulp.h"
+#endif
 
 #define NEUREKA_PULP_CLUSTER_CLUSTER_CTRL_BASE_ADDR (ARCHI_CLUSTER_CTRL_ADDR)
 #define NEUREKA_PULP_CLUSTER_CLUSTER_CTRL_HWPE_OFFS 0x18
